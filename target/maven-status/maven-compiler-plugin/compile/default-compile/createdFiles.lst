@@ -1,0 +1,5 @@
+com\digitalfix\catalog\MsDigitalfixCatalogApplication.class
+com\digitalfix\catalog\repository\CatalogItemRepository.class
+com\digitalfix\catalog\controller\CatalogController.class
+com\digitalfix\catalog\entity\CatalogItem.class
+com\digitalfix\catalog\config\SecurityConfig.class
